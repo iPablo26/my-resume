@@ -129,4 +129,3 @@ Below is a detailed breakdown of my recent GitHub repositories covering **Cloud 
 * 📄 **Complete Resume:** [Peter_Okwukogu_Resume.md](file:///Users/peterokwukogu/Documents/data_sci-ai-cloud-project/Resume/my-resume/Peter_Okwukogu_Resume.md)
 
 ---
-*Developed with precision for roles in Data Science, Cloud Architecture, and AI/ML Engineering.*
