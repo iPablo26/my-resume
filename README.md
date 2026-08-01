@@ -156,6 +156,3 @@ Below is a comprehensive breakdown of my 8 open-source repositories covering **M
 * 📧 **Email:** [peter.okwukogu@gmail.com](mailto:peter.okwukogu@gmail.com)
 * 🌐 **GitHub Profile:** [github.com/iPablo26](https://github.com/iPablo26)
 * 📄 **Complete Resume:** [Peter_Okwukogu_Resume.md](file:///Users/peterokwukogu/Documents/data_sci-ai-cloud-project/Resume/my-resume/Peter_Okwukogu_Resume.md)
-
----
-*Architected with precision for senior roles in AI Systems Engineering, Multi-Agent Orchestration, Data Science, and Cloud Architecture.*
